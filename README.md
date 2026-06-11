@@ -1,0 +1,2 @@
+# gitadora_skill_ranking
+ギタドラのスキルランキングを確認できる機能
